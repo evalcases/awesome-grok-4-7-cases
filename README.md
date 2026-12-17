@@ -1,0 +1,38 @@
+<a href="https://www.evalcases.com/models/grok-4-7"><img src="assets/banner.png" width="100%" alt="Grok 4.7 examples &amp; prompts on EvalCases"></a>
+
+# Awesome Grok 4.7 cases: examples & prompts
+
+The best real-world Grok 4.7 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+
+**Vendor:** xAI  
+**Released:** 2026-09-21  
+**On EvalCases:** https://www.evalcases.com/models/grok-4-7
+
+## Cases (1)
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hand-extensor-tendons-blender-grok"><img src="assets/thumbs/hand-extensor-tendons-blender-grok.jpg" width="200" alt="Extensor Tendons of a Human Hand Modelled in Blender"></a><br><a href="cases/hand-extensor-tendons-blender-grok.md">Extensor Tendons of a Human Hand Modelled in Blender</a> · 👍 66</td>
+</tr>
+</table>
+
+## Comparisons (4)
+
+Grok 4.7 side by side with other models. Each comparison also appears in the other models' repos.
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/build-an-engine-four-models"><img src="assets/thumbs/build-an-engine-four-models.jpg" width="200" alt="Build an Engine: Four-Model Comparison"></a><br><a href="comparisons/build-an-engine-four-models.md">Build an Engine: Four-Model Comparison</a> · 👍 121</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/buzzsaw-room-escape-four-model-stack"><img src="assets/thumbs/buzzsaw-room-escape-four-model-stack.jpg" width="200" alt="Buzzsaw room escape, four-model stack"></a><br><a href="comparisons/buzzsaw-room-escape-four-model-stack.md">Buzzsaw room escape, four-model stack</a> · 👍 37</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gothic-throne-room-sorcerer-four-models-comparison"><img src="assets/thumbs/gothic-throne-room-sorcerer-four-models-comparison.jpg" width="200" alt="Gothic Throne Room with an Armored Sorcerer: Four Models, Same Prompt"></a><br><a href="comparisons/gothic-throne-room-sorcerer-four-models-comparison.md">Gothic Throne Room with an Armored Sorcerer: Four Models, Same Prompt</a> · 👍 51</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark"><img src="assets/thumbs/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.jpg" width="200" alt="Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark"></a><br><a href="comparisons/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.md">Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark</a> · 👍 42</td>
+</tr>
+</table>
+
+## What gets in
+
+Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).
+
+## Credit and removal
+
+Prompts and outputs belong to their original authors; every file names the author and links the original post. If you are the author and want a case removed, [open an issue](https://github.com/evalcases/awesome-grok-4-7-cases/issues/new).
