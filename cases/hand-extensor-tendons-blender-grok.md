@@ -10,7 +10,7 @@ The inside of a human hand modelled in Blender by Grok 4.7: bones and skin as a 
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender, Python |
 | Author | [@0x_rody](https://x.com/0x_rody) |
-| Original post | 3.7k views · 66 likes · 11 reposts · 75 bookmarks · 4 replies (as of 2026-12-17) |
+| Original post | 11k views · 212 likes · 30 reposts · 192 bookmarks · 6 replies (as of 2026-12-18) |
 
 ## Output
 
