@@ -12,7 +12,7 @@ The best real-world Grok 4.7 outputs people posted, picked by [EvalCases](https:
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hand-extensor-tendons-blender-grok"><img src="assets/thumbs/hand-extensor-tendons-blender-grok.jpg" width="200" alt="Extensor Tendons of a Human Hand Modelled in Blender"></a><br><a href="cases/hand-extensor-tendons-blender-grok.md">Extensor Tendons of a Human Hand Modelled in Blender</a> · 👍 212</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hand-extensor-tendons-blender-grok"><img src="assets/thumbs/hand-extensor-tendons-blender-grok.jpg" width="200" alt="Extensor Tendons of a Human Hand Modelled in Blender"></a><br><a href="cases/hand-extensor-tendons-blender-grok.md">Extensor Tendons of a Human Hand Modelled in Blender</a> · 👍 214</td>
 </tr>
 </table>
 
