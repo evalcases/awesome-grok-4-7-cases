@@ -8,6 +8,12 @@ The best real-world Grok 4.7 outputs people posted, picked by [EvalCases](https:
 **Released:** 2026-09-22  
 **On EvalCases:** https://www.evalcases.com/models/grok-4-7
 
+## Featured with Full Prompts
+
+Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on any page below:
+
+- **[Full prompt included] Build an Engine: Four-Model Comparison** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/build-an-engine-four-models)
+
 ## Cases (1)
 
 <table>
@@ -22,7 +28,7 @@ Grok 4.7 side by side with other models. Each comparison also appears in the oth
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/build-an-engine-four-models"><img src="assets/thumbs/build-an-engine-four-models.jpg" width="200" alt="Build an Engine: Four-Model Comparison"></a><br><a href="comparisons/build-an-engine-four-models.md">Build an Engine: Four-Model Comparison</a> · 👍 121</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/build-an-engine-four-models"><img src="assets/thumbs/build-an-engine-four-models.jpg" width="200" alt="Build an Engine: Four-Model Comparison"></a><br><a href="comparisons/build-an-engine-four-models.md">Build an Engine: Four-Model Comparison</a> · 👍 121<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/spike-roller-death-room-escape-four-models-comparison"><img src="assets/thumbs/spike-roller-death-room-escape-four-models-comparison.jpg" width="200" alt="Four AI Models Escaping a Spike-Roller Death Room"></a><br><a href="comparisons/spike-roller-death-room-escape-four-models-comparison.md">Four AI Models Escaping a Spike-Roller Death Room</a> · 👍 89</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gothic-throne-room-sorcerer-four-models-comparison"><img src="assets/thumbs/gothic-throne-room-sorcerer-four-models-comparison.jpg" width="200" alt="Gothic Throne Room with an Armored Sorcerer: Four Models, Same Prompt"></a><br><a href="comparisons/gothic-throne-room-sorcerer-four-models-comparison.md">Gothic Throne Room with an Armored Sorcerer: Four Models, Same Prompt</a> · 👍 61</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/buzzsaw-room-escape-four-model-stack"><img src="assets/thumbs/buzzsaw-room-escape-four-model-stack.jpg" width="200" alt="Buzzsaw room escape, four-model stack"></a><br><a href="comparisons/buzzsaw-room-escape-four-model-stack.md">Buzzsaw room escape, four-model stack</a> · 👍 37</td>
