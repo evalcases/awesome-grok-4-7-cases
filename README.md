@@ -22,7 +22,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 </table>
 
-## Comparisons (8)
+## Comparisons (9)
 
 Grok 4.7 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -34,9 +34,12 @@ Grok 4.7 side by side with other models. Each comparison also appears in the oth
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gothic-throne-room-sorcerer-four-models-comparison"><img src="assets/thumbs/gothic-throne-room-sorcerer-four-models-comparison.jpg" width="200" alt="Gothic Throne Room with an Armored Sorcerer: Four Models, Same Prompt"></a><br><a href="comparisons/gothic-throne-room-sorcerer-four-models-comparison.md">Gothic Throne Room with an Armored Sorcerer: Four Models, Same Prompt</a> · 👍 61</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/flooding-room-four-model-comparison"><img src="assets/thumbs/flooding-room-four-model-comparison.jpg" width="200" alt="Four Models Try to Escape a Flooding Locked Room"></a><br><a href="comparisons/flooding-room-four-model-comparison.md">Four Models Try to Escape a Flooding Locked Room</a> · 👍 64</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/buzzsaw-room-escape-four-model-stack"><img src="assets/thumbs/buzzsaw-room-escape-four-model-stack.jpg" width="200" alt="Buzzsaw room escape, four-model stack"></a><br><a href="comparisons/buzzsaw-room-escape-four-model-stack.md">Buzzsaw room escape, four-model stack</a> · 👍 37</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark"><img src="assets/thumbs/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.jpg" width="200" alt="Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark"></a><br><a href="comparisons/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.md">Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark</a> · 👍 42</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/buzzsaw-escape-rooms-four-ai-models-comparison"><img src="assets/thumbs/buzzsaw-escape-rooms-four-ai-models-comparison.jpg" width="200" alt="Four AI Models Escaping Rooms with Buzzsaws"></a><br><a href="comparisons/buzzsaw-escape-rooms-four-ai-models-comparison.md">Four AI Models Escaping Rooms with Buzzsaws</a> · 👍 29</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/four-rooms-buzzsaw-escape-comparison"><img src="assets/thumbs/four-rooms-buzzsaw-escape-comparison.jpg" width="200" alt="Four Rooms, Buzzsaws Closing In: Astra 6.3, Gemini 4 Carbon, Fable 5.2 and Grok 4.7"></a><br><a href="comparisons/four-rooms-buzzsaw-escape-comparison.md">Four Rooms, Buzzsaws Closing In: Astra 6.3, Gemini 4 Carbon, Fable 5.2 and Grok 4.7</a> · 👍 18</td>
 </tr>
 </table>
