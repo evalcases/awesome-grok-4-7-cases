@@ -13,6 +13,7 @@ The best real-world Grok 4.7 outputs people posted, picked by [EvalCases](https:
 Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on any page below:
 
 - **[Full prompt included] Build an Engine: Four-Model Comparison** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/build-an-engine-four-models)
+- **[Full prompt included] Low-Poly 3D Island and Bakery by Four Models** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/four-models-low-poly-island-and-bakery)
 
 ## Cases (1)
 
@@ -22,7 +23,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 </table>
 
-## Comparisons (11)
+## Comparisons (12)
 
 Grok 4.7 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -43,6 +44,7 @@ Grok 4.7 side by side with other models. Each comparison also appears in the oth
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark"><img src="assets/thumbs/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.jpg" width="200" alt="Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark"></a><br><a href="comparisons/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.md">Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark</a> · 👍 42</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/buzzsaw-escape-rooms-four-ai-models-comparison"><img src="assets/thumbs/buzzsaw-escape-rooms-four-ai-models-comparison.jpg" width="200" alt="Four AI Models Escaping Rooms with Buzzsaws"></a><br><a href="comparisons/buzzsaw-escape-rooms-four-ai-models-comparison.md">Four AI Models Escaping Rooms with Buzzsaws</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/four-rooms-buzzsaw-escape-comparison"><img src="assets/thumbs/four-rooms-buzzsaw-escape-comparison.jpg" width="200" alt="Four Rooms, Buzzsaws Closing In: Astra 6.3, Gemini 4 Carbon, Fable 5.2 and Grok 4.7"></a><br><a href="comparisons/four-rooms-buzzsaw-escape-comparison.md">Four Rooms, Buzzsaws Closing In: Astra 6.3, Gemini 4 Carbon, Fable 5.2 and Grok 4.7</a> · 👍 18</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/four-models-low-poly-island-and-bakery"><img src="assets/thumbs/four-models-low-poly-island-and-bakery.jpg" width="200" alt="Low-Poly 3D Island and Bakery by Four Models"></a><br><a href="comparisons/four-models-low-poly-island-and-bakery.md">Low-Poly 3D Island and Bakery by Four Models</a> · 👍 13<br><small>Full prompt included</small></td>
 </tr>
 </table>
 
